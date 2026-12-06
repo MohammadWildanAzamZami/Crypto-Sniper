@@ -3,9 +3,14 @@
 > ⚙️ File ini **dibuat otomatis** oleh `scripts/update-jurnal.js` dari riwayat git.
 > Jangan diedit manual — perubahan akan tertimpa. Untuk jurnal naratif, lihat `JURNAL-HARIAN.md`.
 >
-> Terakhir diperbarui: **2026-12-06 18:39** · Total **261** commit dalam **58** hari.
+> Terakhir diperbarui: **2026-12-06 20:00** · Total **262** commit dalam **59** hari.
 
 ---
+
+## 2026-12-06 (Minggu) — 1 commit
+
+**📝 Dokumentasi**
+- docs(jurnal): auto-update rekap harian terjadwal [jurnal-auto]  `8ada27c`
 
 ## 2026-11-28 (Sabtu) — 1 commit
 
